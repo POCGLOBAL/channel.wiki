@@ -1,4 +1,4 @@
 Welcome to the channel wiki!
 
-- [[Adding Channel]]
+- [[Adding Custom Channel]]
 - [[Add Wallpaper]]
