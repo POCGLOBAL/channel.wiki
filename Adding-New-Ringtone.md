@@ -1,3 +1,5 @@
+> This feature available for licensed only
+
 Ringtone Format
 * WAV
 * Sample rate 16000 or 8000 hz
